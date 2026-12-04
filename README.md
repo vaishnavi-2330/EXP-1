@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** | VAZISHNAVI T | **Reg. No.:** | 212225100057 |
+| **Name:** | VAISHNAVI T | **Reg. No.:** | 212225100057 |
 
 ---
 
